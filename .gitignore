@@ -416,3 +416,9 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Azurite
+__blobstorage__
+__queuestorage__
+__azurite_db*.json
+AzuriteConfig
