@@ -31,7 +31,7 @@ public class QueueTriggerExample
         var sendGridMessage = new SendGridMessage();
         sendGridMessage.From = new EmailAddress(queueMessage.From, "CoP Cloud");
         sendGridMessage.Subject = queueMessage.Subject;
-        sendGridMessage.Contents = [new Content("text/html", queueMessage.HtmlBody)];
+        sendGridMessage.Contents = new List<Content> { new Content("text/html", queueMessage.HtmlBody) };
         sendGridMessage.AddTo(new EmailAddress(queueMessage.To));
 
         return sendGridMessage;
